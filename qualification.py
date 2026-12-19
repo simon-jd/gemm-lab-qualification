@@ -40,7 +40,12 @@ def crosscheck_reference(a,b,expected,samples=64):
     indices=[0] if count==1 else [(j*(m*n-1))//(count-1) for j in range(count)]
     for index in indices:
         row,col=divmod(index,n)
-        scalar=math.fsum(float(aa[row,t])*float(bb[t,col]) for t in range(k))
+        # Extract just the sampled row and column. Tensor indexing for each
+        # scalar would dispatch 2*K operations per dot. tolist() widens the
+        # FP16 values exactly and preserves logical order even for views.
+        left = aa[row].tolist()
+        right = bb[:, col].tolist()
+        scalar = math.fsum(x * y for x, y in zip(left, right, strict=True))
         if not math.isclose(float(expected[row,col]),scalar,rel_tol=1e-12,abs_tol=1e-10):
             raise AssertionError(f'independent scalar reference mismatch at ({row},{col})')
 
