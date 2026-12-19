@@ -1,0 +1,180 @@
+{
+  "git": "4940f99aea6cedbf5dd221d49d51763593ee9ace",
+  "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "python": "3.12.15",
+  "torch": "2.13.0+cu130",
+  "threads": 2,
+  "seed": 1730,
+  "digest": "98e20a8cd5968314fde6fca6a5d684d716eb0602b5da1716f6d2af1aa51af5f9",
+  "peak_kib": 852508,
+  "samples": [
+    {
+      "case": "decode-m8",
+      "layout": "contiguous",
+      "wall_ms": 194.066061,
+      "cpu_ms": 194.039113,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m8",
+      "layout": "strided",
+      "wall_ms": 655.912576,
+      "cpu_ms": 655.638871,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m32",
+      "layout": "contiguous",
+      "wall_ms": 870.787412,
+      "cpu_ms": 870.455368,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m32",
+      "layout": "strided",
+      "wall_ms": 760.901144,
+      "cpu_ms": 760.679026,
+      "check_ms": null
+    },
+    {
+      "case": "tail",
+      "layout": "contiguous",
+      "wall_ms": 1.896747,
+      "cpu_ms": 1.898154,
+      "check_ms": null
+    },
+    {
+      "case": "tail",
+      "layout": "strided",
+      "wall_ms": 1.882209,
+      "cpu_ms": 1.883568,
+      "check_ms": null
+    },
+    {
+      "case": "square",
+      "layout": "contiguous",
+      "wall_ms": 17.317013,
+      "cpu_ms": 17.320055,
+      "check_ms": null
+    },
+    {
+      "case": "square",
+      "layout": "strided",
+      "wall_ms": 17.735991,
+      "cpu_ms": 17.718634,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m8",
+      "layout": "contiguous",
+      "wall_ms": 193.340591,
+      "cpu_ms": 193.318682,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m8",
+      "layout": "strided",
+      "wall_ms": 213.352122,
+      "cpu_ms": 213.332122,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m32",
+      "layout": "contiguous",
+      "wall_ms": 232.039259,
+      "cpu_ms": 231.995708,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m32",
+      "layout": "strided",
+      "wall_ms": 636.759142,
+      "cpu_ms": 636.49089,
+      "check_ms": null
+    },
+    {
+      "case": "tail",
+      "layout": "contiguous",
+      "wall_ms": 3.859124,
+      "cpu_ms": 3.862565,
+      "check_ms": null
+    },
+    {
+      "case": "tail",
+      "layout": "strided",
+      "wall_ms": 2.188276,
+      "cpu_ms": 2.189948,
+      "check_ms": null
+    },
+    {
+      "case": "square",
+      "layout": "contiguous",
+      "wall_ms": 73.471822,
+      "cpu_ms": 73.477911,
+      "check_ms": null
+    },
+    {
+      "case": "square",
+      "layout": "strided",
+      "wall_ms": 82.600103,
+      "cpu_ms": 82.564659,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m8",
+      "layout": "contiguous",
+      "wall_ms": 565.034618,
+      "cpu_ms": 564.876101,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m8",
+      "layout": "strided",
+      "wall_ms": 767.086254,
+      "cpu_ms": 766.812188,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m32",
+      "layout": "contiguous",
+      "wall_ms": 869.426167,
+      "cpu_ms": 869.044189,
+      "check_ms": null
+    },
+    {
+      "case": "decode-m32",
+      "layout": "strided",
+      "wall_ms": 573.88742,
+      "cpu_ms": 573.702713,
+      "check_ms": null
+    },
+    {
+      "case": "tail",
+      "layout": "contiguous",
+      "wall_ms": 5.308543,
+      "cpu_ms": 5.312391,
+      "check_ms": null
+    },
+    {
+      "case": "tail",
+      "layout": "strided",
+      "wall_ms": 3.137116,
+      "cpu_ms": 3.138996,
+      "check_ms": null
+    },
+    {
+      "case": "square",
+      "layout": "contiguous",
+      "wall_ms": 30.955735,
+      "cpu_ms": 30.958968,
+      "check_ms": null
+    },
+    {
+      "case": "square",
+      "layout": "strided",
+      "wall_ms": 22.731483,
+      "cpu_ms": 22.723135,
+      "check_ms": null
+    }
+  ]
+}

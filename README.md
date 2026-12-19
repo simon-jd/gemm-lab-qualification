@@ -2,6 +2,9 @@
 
 A single-GPU numerical qualification lab for FP16 GEMM and bias+SiLU fragments, with independent CPU references, explicit unsupported-layout fallbacks, paired timing, and isolated experiment ownership.
 
+See the [FP64 qualification performance report](PERF_REPORT.md) for
+paired CPU reference timings, CUDA profiling and reproducible checks.
+
 ## Results
 
 These results come from a separate cloud test run. The device, workload, timing round, and counting boundaries below remain part of each result. They are distinct from the CPU checks performed in this checkout; cloud-hosted testing does not imply production deployment.
